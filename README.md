@@ -1,2 +1,2 @@
-# LogicaYAlgoritmos
-Tareas de logica y algorimtos 
+# AnalisiYAlgoritmos
+Tareas de Analis y diseño de algorimtos 
